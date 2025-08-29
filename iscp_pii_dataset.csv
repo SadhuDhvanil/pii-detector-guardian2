@@ -1,0 +1,7 @@
+record_id,Data_json
+1,"{\"phone\": \"9876543210\", \"name\": \"John Smith\", \"email\": \"john@example.com\"}"
+2,"{\"email\": \"solo@example.com\"}"
+3,"{\"address\": \"221B Baker Street\", \"pin_code\": \"110001\"}"
+4,"{\"passport\": \"P1234567\", \"upi_id\": \"dhvanil@ybl\"}"
+
+

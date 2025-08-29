@@ -1,0 +1,5 @@
+record_id,redacted_data_json,is_pii
+1,"{""raw"": ""{\\phone\\\"": \\\""98XXXXXX10\\\""""}",False
+2,"{""raw"": ""{\\email\\\"": \\\""soXX@example.com\\\""}\""""}",False
+3,"{""raw"": ""{\\address\\\"": \\\""221B Baker Street\\\""""}",False
+4,"{""raw"": ""{\\passport\\\"": \\\""PXXXXX67\\\""""}",False
